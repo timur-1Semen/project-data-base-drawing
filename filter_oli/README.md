@@ -17,6 +17,7 @@ Model 3D contoh dari FreeCAD 26.3, dirender dengan Blender 5.2.6.
 | `buat_model.py` | Pembuat model; ubah ukuran di `P`, lalu jalankan lagi |
 | `render.py` | Render Blender: produk, bawah, potongan, urai |
 | `buat_glb.py` | Pembuat keempat file GLB |
+| `buat_video.py` | Render frame animasi terurai untuk MP4 dan GIF |
 | `render_colab.ipynb` | Menjalankan `render.py` di Google Colab |
 
 Komponen di FCStd adalah solid jadi tanpa riwayat fitur. Untuk mengubah ukuran, ubah `buat_model.py`. Ukuran bagian dalam (elemen, katup, tabung) masih tertulis langsung di fungsinya, jadi perubahan diameter atau tinggi yang besar perlu penyesuaian di sana juga.
