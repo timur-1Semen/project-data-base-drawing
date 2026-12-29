@@ -7,6 +7,7 @@ Model 3D contoh dari FreeCAD 26.3, dirender dengan Blender 5.2.6.
 | File | Isi |
 |---|---|
 | `model/filter_oli.FCStd` | Model untuk dibuka di FreeCAD, 9 komponen |
+| `model/filter_oli.glb` | Model berwarna untuk dilihat dan diputar, atau dipasang di web |
 | `model/filter_oli.step` | Format pertukaran untuk CAD lain |
 | `model/*.stl`, `model/potongan/*.stl` | Mesh untuk render |
 | `model/info.json` | Parameter dan hasil pemeriksaan geometri |
