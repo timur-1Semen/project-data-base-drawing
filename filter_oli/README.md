@@ -8,11 +8,15 @@ Model 3D contoh dari FreeCAD 26.3, dirender dengan Blender 5.2.6.
 |---|---|
 | `model/filter_oli.FCStd` | Model untuk dibuka di FreeCAD, 9 komponen |
 | `model/filter_oli.glb` | Model berwarna untuk dilihat dan diputar, atau dipasang di web |
+| `model/filter_oli_urai.glb` | Terurai mendatar, untuk slide |
+| `model/filter_oli_potongan.glb` | Seperempat dibuka, bagian dalam terlihat |
+| `model/filter_oli_animasi.glb` | Animasi 8,5 detik: menutup lalu membuka lagi |
 | `model/filter_oli.step` | Format pertukaran untuk CAD lain |
 | `model/*.stl`, `model/potongan/*.stl` | Mesh untuk render |
 | `model/info.json` | Parameter dan hasil pemeriksaan geometri |
 | `buat_model.py` | Pembuat model; ubah ukuran di `P`, lalu jalankan lagi |
 | `render.py` | Render Blender: produk, bawah, potongan, urai |
+| `buat_glb.py` | Pembuat keempat file GLB |
 | `render_colab.ipynb` | Menjalankan `render.py` di Google Colab |
 
 Komponen di FCStd adalah solid jadi tanpa riwayat fitur. Untuk mengubah ukuran, ubah `buat_model.py`. Ukuran bagian dalam (elemen, katup, tabung) masih tertulis langsung di fungsinya, jadi perubahan diameter atau tinggi yang besar perlu penyesuaian di sana juga.
