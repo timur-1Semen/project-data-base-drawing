@@ -1,0 +1,146 @@
+{
+ "freecad": "26.3.0",
+ "parameter": {
+  "diameter": 76.0,
+  "tinggi": 85.0,
+  "tebal_kaleng": 0.8,
+  "radius_kubah": 9.0,
+  "jumlah_alur": 15,
+  "ulir_mayor": 19.05,
+  "ulir_pitch": 1.5875,
+  "gasket_od": 71.0,
+  "gasket_id": 62.0,
+  "lubang_masuk": 8,
+  "lubang_masuk_dia": 6.0,
+  "lipatan_kertas": 45
+ },
+ "bagian": [
+  {
+   "file": "01_gasket.stl",
+   "nama": "Gasket karet",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 12180,
+   "volume_mm3": 4643.2,
+   "z": [
+    0.0,
+    5.0
+   ],
+   "diameter": 70.99
+  },
+  {
+   "file": "02_pelat_dasar.stl",
+   "nama": "Pelat dasar berulir",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 11766,
+   "volume_mm3": 14630.7,
+   "z": [
+    3.0,
+    14.0
+   ],
+   "diameter": 74.39
+  },
+  {
+   "file": "03_katup_anti_balik.stl",
+   "nama": "Katup anti balik",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 2524,
+   "volume_mm3": 3007.1,
+   "z": [
+    7.0,
+    11.4
+   ],
+   "diameter": 55.99
+  },
+  {
+   "file": "04_tutup_bawah.stl",
+   "nama": "Tutup elemen bawah",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 1260,
+   "volume_mm3": 2037.3,
+   "z": [
+    11.4,
+    15.4
+   ],
+   "diameter": 63.99
+  },
+  {
+   "file": "05_tabung_tengah.stl",
+   "nama": "Tabung tengah",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 12996,
+   "volume_mm3": 2393.9,
+   "z": [
+    12.0,
+    68.0
+   ],
+   "diameter": 25.0
+  },
+  {
+   "file": "06_kertas_saring.stl",
+   "nama": "Kertas saring",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 720,
+   "volume_mm3": 24305.8,
+   "z": [
+    12.0,
+    68.0
+   ],
+   "diameter": 62.56
+  },
+  {
+   "file": "07_tutup_atas.stl",
+   "nama": "Tutup elemen atas",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 836,
+   "volume_mm3": 2336.5,
+   "z": [
+    64.6,
+    68.6
+   ],
+   "diameter": 63.99
+  },
+  {
+   "file": "08_pegas.stl",
+   "nama": "Pegas",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 24420,
+   "volume_mm3": 442.2,
+   "z": [
+    68.6,
+    84.2
+   ],
+   "diameter": 21.6
+  },
+  {
+   "file": "09_kaleng.stl",
+   "nama": "Kaleng",
+   "valid": true,
+   "solid": 1,
+   "mesh_tertutup": true,
+   "segitiga": 56084,
+   "volume_mm3": 19705.5,
+   "z": [
+    2.5,
+    85.0
+   ],
+   "diameter": 78.39
+  }
+ ],
+ "tabrakan": []
+}
