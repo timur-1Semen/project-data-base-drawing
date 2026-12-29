@@ -19,6 +19,10 @@ FPS = 24
 # detik: (posisi terurai 0..1); mulai dan selesai terurai agar bingkainya muat
 WAKTU = [(0, 1), (1.5, 1), (4, 0), (5.5, 0), (8, 1), (8.5, 1)]
 
+# PowerPoint memakai cahaya terang: logam cerah tampak putih dan hilang di slide
+r.MATERIAL["baja"] = ((0.19, 0.20, 0.22), 0.55, 0.45)
+r.MATERIAL["pegas"] = ((0.07, 0.075, 0.08), 0.55, 0.40)
+r.MATERIAL["kertas"] = ((0.62, 0.36, 0.10), 0.0, 0.85)
 TENGAH = 70    # mm, agar titik tengah saat terurai = saat tertutup
 
 
